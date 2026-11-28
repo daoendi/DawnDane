@@ -11,7 +11,7 @@
 
 <img src="assets/img/sprites/goku-blue-fire.png" alt="Pixel Goku firing a Kamehameha">
 
-### 🌐 [daovh123.github.io](https://daovh123.github.io)
+### 🌐 [daoendi.github.io/DawnDane](https://daoendi.github.io/DawnDane/)
 <sub>A Dragon Ball pixel portfolio — collect all seven projects and make a wish.</sub>
 
 </div>
