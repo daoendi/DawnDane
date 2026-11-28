@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://cdn.jsdelivr.net; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Nguyen Dang Dao — Software Engineer</title>
+  <meta name="description" content="Portfolio of Nguyen Dang Dao — Software Engineer (OJT at TSDV) and Computer Science student at UET – VNU. Collect all seven projects and make a wish.">
+  <meta name="theme-color" content="#0a1430">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nguyen Dang Dao — Software Engineer">
+  <meta property="og:description" content="A shōnen-anime inspired portfolio. Collect all seven projects and make a wish.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;500;600;700&family=VT323&family=Tiny5&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css?v=1">
+  <script src="assets/js/boot.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#top" aria-label="Back to top">
+        <span class="orb" data-stars="4" style="--size:32px"></span>
+        <span data-bind="shortName">DAO</span>
+      </a>
+      <div class="nav__tools">
+        <button class="tool-btn" type="button" id="lang-btn">
+          <span class="tool-btn__opt" data-lang="en">EN</span><span class="tool-btn__sep" aria-hidden="true">/</span><span class="tool-btn__opt" data-lang="vi">VI</span>
+        </button>
+        <button class="tool-btn" type="button" id="music-btn" aria-pressed="false">
+          <span class="tool-btn__note" aria-hidden="true">♪</span><span class="tool-btn__state" id="music-state">OFF</span>
+        </button>
+      </div>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="nav-menu" aria-label="Main">
+        <a href="#about" data-i18n="nav.origin">Origin</a>
+        <a href="#power" data-i18n="nav.power">Power</a>
+        <a href="#dragon-balls" class="nav__cta" data-i18n="nav.balls">Dragon Balls</a>
+        <a href="#training" class="nav__cta" data-i18n="nav.training">Training</a>
+        <a href="#wish" data-i18n="nav.wish">Make a wish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-label="Intro">
+      <div class="sky" aria-hidden="true">
+        <span class="cloud" style="--y:12%;--s:1;--t:70s;--d:-12s"></span>
+        <span class="cloud" style="--y:30%;--s:.7;--t:95s;--d:-55s"></span>
+        <span class="cloud" style="--y:6%;--s:.5;--t:120s;--d:-85s"></span>
+        <span class="cloud" style="--y:44%;--s:.85;--t:85s;--d:-30s"></span>
+      </div>
+      <div class="speedlines" aria-hidden="true"></div>
+      <svg class="mesas" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#c8643f" opacity=".75" d="M0 240V150l40-4 12-42 68-4 14 42 96-4 16-68 54-4 18 66 102 4 100-8 14-36 76-4 16 42 134 4 100-8 14-66 66-4 18 66 122 6 100-6 14-38 76-4 16 46 154-6v120z"/>
+        <path fill="#3a1c2e" d="M0 240v-44l90-4 14-42 72-4 16 44 138 6 140-10 14-28 46-2 14 32 156 6 140-8 160 6 14-52 86-4 16 52 144 6 40-24 50-2 12 22 78-4v54z"/>
+      </svg>
+
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="hero__kicker"><span class="blink" aria-hidden="true">●</span> <span data-i18n="hero.kicker">Scouter: new fighter detected</span></p>
+          <h1 class="hero__name">
+            <span class="hero__hello" data-i18n="hero.hello">Hi, I'm</span>
+            <span class="hero__fullname" data-bind="name">Nguyen Dang Dao</span>
+          </h1>
+          <p class="hero__role"><span data-bind="role">Backend Developer</span></p>
+          <p class="bubble" data-bind="tagline">Computer Science student at UET – VNU.</p>
+          <div class="powerread">
+            <span class="powerread__label" data-i18n="hero.pl">Power level</span>
+            <span class="powerread__value" id="pl-value">0</span>
+            <span class="over9000" id="over9000" aria-hidden="true" data-i18n="hero.over">It's over 9000!!</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn" href="#dragon-balls" data-i18n="hero.cta1">Collect my projects</a>
+            <a class="btn btn--ghost" href="#wish" data-i18n="hero.cta2">Make a wish</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="stage" id="stage">
+            <svg class="reticle" viewBox="0 0 200 200" aria-hidden="true">
+              <circle class="r1" cx="100" cy="100" r="97"/>
+              <circle class="r2" cx="100" cy="100" r="88"/>
+              <circle class="r3" cx="100" cy="100" r="76"/>
+              <path class="ticks" d="M100 0v12M100 188v12M0 100h12M188 100h12"/>
+              <path class="corners" d="M22 40V22h18M160 22h18v18M178 160v18h-18M40 178H22v-18"/>
+            </svg>
+            <div class="core">
+              <div class="aura" aria-hidden="true"></div>
+              <div class="flames" id="flames" aria-hidden="true"></div>
+              <span class="orb orb--hero" data-stars="4" role="img" aria-label="A glowing four-star orb" data-i18n-aria="hero.orb"></span>
+              <svg class="sparks" viewBox="0 0 100 100" aria-hidden="true">
+                <polyline points="8,38 16,42 12,48 21,53"/>
+                <polyline points="84,14 78,23 85,26 76,36"/>
+                <polyline points="92,64 83,68 89,74 79,81"/>
+                <polyline points="24,90 30,81 23,79 32,70"/>
+                <polyline points="50,2 46,10 53,12 48,20"/>
+              </svg>
+            </div>
+            <div class="particles" id="particles" aria-hidden="true"></div>
+            <span class="hud hud--tl" aria-hidden="true" data-i18n="hero.locked">◤ Target locked</span>
+            <span class="hud hud--br" aria-hidden="true" data-i18n="hero.scan">Scan 100% ◢</span>
+            <div class="fighter" id="fighter" aria-hidden="true"><img class="fighter__body" id="fighter-body" alt="" draggable="false"></div>
+            <img class="fighter__fire" id="fighter-fire" alt="" aria-hidden="true" draggable="false">
+          </div>
+          <button class="charge" id="charge" type="button">
+            <span class="charge__fill" aria-hidden="true"></span>
+            <span class="charge__label" data-i18n="charge.idle">Hold to charge ki</span>
+          </button>
+          <p class="charge__hint" data-i18n="charge.hint">Press &amp; hold — release to fire a ki blast</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true"><div class="marquee"><div class="marquee__track" id="marquee"></div></div></div>
+
+    <!-- ================= EP 01 · ABOUT ================= -->
+    <section class="section section--paper" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="ep"><span data-i18n="ep">Episode</span> 01</p>
+          <h2 class="title" data-i18n="about.title">The Origin Saga</h2>
+          <p class="lead" data-i18n="about.lead">Every fighter has a beginning. Here's mine.</p>
+        </header>
+        <div class="about">
+          <figure class="panel portrait reveal" id="portrait"></figure>
+          <div class="about__right">
+            <article class="panel bio reveal" id="about-bio"></article>
+            <div class="stats reveal" id="stats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EP 02 · SKILLS ================= -->
+    <section class="section section--scouter on-dark slant slant--rev" id="power">
+      <div class="container">
+        <div class="power-head">
+          <header class="section__head reveal">
+            <p class="ep"><span data-i18n="ep">Episode</span> 02</p>
+            <h2 class="title" data-i18n="power.title">Power Levels</h2>
+            <p class="lead" data-i18n="power.lead">Scouter readings of my current arsenal — self-assessed, and climbing every week.</p>
+          </header>
+          <div class="scan-total reveal">
+            <small data-i18n="power.total">Combined power level</small>
+            <strong id="pl-total" data-count="0">0</strong>
+          </div>
+          <div class="sticker-slot" data-slot="power"></div>
+        </div>
+        <div class="skill-groups" id="skill-groups"></div>
+      </div>
+    </section>
+
+    <!-- ================= EP 03 · PROJECTS ================= -->
+    <section class="section section--space on-dark slant" id="dragon-balls">
+      <div class="starfield" aria-hidden="true"></div>
+      <div class="container">
+        <div class="balls-head">
+          <header class="section__head reveal">
+            <p class="ep"><span data-i18n="ep">Episode</span> 03</p>
+            <h2 class="title" data-i18n="balls.title">The Seven Dragon Balls</h2>
+            <p class="lead" data-i18n="balls.lead">Seven projects scattered across my journey. Tap an orb to collect it — gather all seven and something legendary happens.</p>
+          </header>
+          <div class="radar reveal" id="radar">
+            <div class="radar__device">
+              <div class="radar__screen" id="radar-screen">
+                <div class="radar__sweep"></div>
+                <span class="radar__me"></span>
+              </div>
+            </div>
+            <div class="radar__info" role="status" aria-live="polite">
+              <small data-i18n="balls.radar">Dragon radar</small>
+              <span class="radar__count"><span data-collected>0</span>/<span data-total>7</span></span>
+              <span class="radar__sub" data-i18n="balls.collected">collected</span>
+              <button class="radar__reset" type="button" id="radar-reset" data-i18n="balls.scatter">Scatter them again</button>
+            </div>
+          </div>
+          <div class="sticker-slot" data-slot="balls"></div>
+        </div>
+        <div class="balls" id="balls"></div>
+      </div>
+    </section>
+
+    <!-- ================= EP 04 · EXPERIENCE ================= -->
+    <section class="section section--paper slant slant--rev" id="training">
+      <div class="container training__inner">
+        <div class="sticker-slot" data-slot="training"></div>
+        <header class="section__head section__head--center reveal">
+          <p class="ep"><span data-i18n="ep">Episode</span> 04</p>
+          <h2 class="title" data-i18n="training.title">Training Arc</h2>
+          <p class="lead" data-i18n="training.lead">Education, internships — and the next level I'm training for.</p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ================= EP 05 · CONTACT ================= -->
+    <section class="section section--night on-dark slant wish" id="wish">
+      <div class="wish__stars" aria-hidden="true"></div>
+      <div class="serpent" id="serpent" aria-hidden="true"></div>
+      <div class="wish__flash" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <p class="ep"><span data-i18n="ep">Episode</span> 05</p>
+          <h2 class="title" data-i18n="wish.title">Make a Wish</h2>
+          <p class="lead" data-i18n="wish.lead">Gather the Dragon Balls and summon the eternal dragon… or just send me a message. Both work.</p>
+        </header>
+
+        <div class="altar reveal">
+          <div class="altar__ring" id="altar-ring"></div>
+          <button class="summon" id="summon" type="button">
+            <span class="summon__big">Summon!</span>
+            <span class="summon__small" id="summon-sub">0/7 balls</span>
+          </button>
+        </div>
+        <p class="wish__voice" id="wish-voice" aria-live="polite">The dragon is sleeping…</p>
+
+        <div class="contact reveal">
+          <div class="ccard">
+            <h3 data-i18n="wish.speak">Speak your wish</h3>
+            <div class="wish-chips" id="wish-chips" role="group" aria-label="Choose a wish" data-i18n-aria="wish.choose"></div>
+            <form id="wish-form" novalidate>
+              <label class="field"><span data-i18n="wish.name">Your name</span><input name="name" type="text" autocomplete="name" required></label>
+              <label class="field"><span data-i18n="wish.message">Your wish (message)</span><textarea name="message" rows="5" required></textarea></label>
+              <button class="btn" type="submit" data-i18n="wish.send">Grant my wish ✦</button>
+              <p class="form-note" data-i18n="wish.note">Opens your email app with the message pre-filled.</p>
+            </form>
+          </div>
+          <div class="ccard ccard--direct">
+            <div class="sticker-slot" data-slot="contact"></div>
+            <h3 data-i18n="wish.direct">Direct line</h3>
+            <a class="direct-email" id="direct-email" href="#">email</a>
+            <button class="chip-btn" type="button" id="copy-email" data-i18n="wish.copy">Copy email</button>
+            <ul class="socials" id="socials"></ul>
+            <p class="contact__loc" id="loc"></p>
+            <a class="btn btn--gold" id="cv-link" href="#" target="_blank" rel="noopener">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="cast" id="cast" aria-hidden="true"></div>
+      <p>© <span id="year">2026</span> <span data-bind="name">Nguyen Dang Dao</span> · <span data-i18n="footer.built">Built with HTML, CSS &amp; a lot of ki.</span></p>
+      <a class="footer__top" href="#top" data-i18n="footer.top">Back to top ▲</a>
+      <p class="footer__note" data-i18n-html="footer.credit">Pixel sprites by <a href="https://www.deviantart.com/qsab101" target="_blank" rel="noopener">QUE (qsab101)</a> &amp; <a href="https://www.deviantart.com/lukasahl1" target="_blank" rel="noopener">Luka (lukasahl1)</a>, with AngryBoy, Extreme Butouden, LanceMaster &amp; MadChefx. Dragon Ball © Bird Studio/Shueisha, Toei Animation. Fan-made, non-commercial portfolio — not affiliated with or endorsed by the rights holders.</p>
+    </div>
+  </footer>
+
+  <a class="radar-dock" id="radar-dock" href="#dragon-balls" aria-label="Dragon radar">
+    <span class="radar-dock__mini" aria-hidden="true"></span>
+    <span><b data-collected>0</b>/<span data-total>7</span></span>
+  </a>
+
+  <dialog class="pmodal" id="pmodal" aria-labelledby="pmodal-title">
+    <div class="pmodal__inner">
+      <button class="pmodal__close" type="button" data-close aria-label="Close" data-i18n-aria="balls.close">✕</button>
+      <div id="pmodal-body"></div>
+    </div>
+  </dialog>
+
+  <aside class="player" id="player" aria-label="Music player" data-i18n-aria="player.label" hidden>
+    <div class="player__bar">
+      <button class="player__btn player__play" id="player-play" type="button" aria-label="Play">
+        <span class="player__icon" aria-hidden="true">▶</span>
+      </button>
+      <div class="player__now">
+        <span class="player__eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="player__title" id="player-title">—</span>
+      </div>
+      <button class="player__btn" id="player-next" type="button" aria-label="Next" data-i18n-aria="player.next">
+        <span aria-hidden="true">⏭</span>
+      </button>
+      <button class="player__btn" id="player-list-btn" type="button" aria-expanded="false" aria-controls="player-list" aria-label="Playlist" data-i18n-aria="player.list">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+    <label class="player__vol">
+      <span class="player__vol-label" aria-hidden="true">VOL</span>
+      <input type="range" id="player-vol" min="0" max="100" step="1" value="17" aria-label="Volume" data-i18n-aria="player.volume">
+      <span class="player__vol-num" id="player-vol-num" aria-hidden="true">17</span>
+    </label>
+    <ol class="player__list" id="player-list" hidden></ol>
+  </aside>
+
+  <div class="fx" id="fx" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Please enable JavaScript to see the full portfolio.</p></noscript>
+
+  <script src="assets/js/data.js?v=1"></script>
+  <script src="assets/js/i18n.js?v=1"></script>
+  <script src="assets/js/sprites.js?v=1"></script>
+  <script src="assets/js/main.js?v=1"></script>
+</body>
+</html>

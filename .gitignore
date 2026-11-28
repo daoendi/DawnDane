@@ -1,0 +1,22 @@
+# --- local tooling (never published) ---
+.claude/
+.vscode/
+.idea/
+node_modules/
+*.log
+
+# --- personal documents: the CV is not published on the site ---
+*.pdf
+*.doc
+*.docx
+
+# --- secrets, just in case ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+.DS_Store

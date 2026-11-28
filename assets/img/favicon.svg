@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><radialGradient id="g" cx="34%" cy="30%" r="75%"><stop offset="0" stop-color="#fff1b8"/><stop offset=".2" stop-color="#ffc93c"/><stop offset=".55" stop-color="#ff9a0a"/><stop offset=".8" stop-color="#f26a00"/><stop offset="1" stop-color="#b84300"/></radialGradient></defs>
+<circle cx="32" cy="32" r="30" fill="url(#g)" stroke="#14121c" stroke-width="2"/>
+<g fill="#e1261c" stroke="#9c1208" stroke-width=".6" stroke-linejoin="round"><polygon points="32.00,10.19 33.91,15.29 39.35,15.53 35.09,18.92 36.54,24.17 32.00,21.17 27.46,24.17 28.91,18.92 24.65,15.53 30.09,15.29"/><polygon points="18.56,24.27 20.47,29.37 25.91,29.61 21.65,33.00 23.10,38.25 18.56,35.25 14.02,38.25 15.47,33.00 11.21,29.61 16.65,29.37"/><polygon points="45.44,24.27 47.35,29.37 52.79,29.61 48.53,33.00 49.98,38.25 45.44,35.25 40.90,38.25 42.35,33.00 38.09,29.61 43.53,29.37"/><polygon points="32.00,38.35 33.91,43.45 39.35,43.69 35.09,47.08 36.54,52.33 32.00,49.33 27.46,52.33 28.91,47.08 24.65,43.69 30.09,43.45"/></g>
+<ellipse cx="21" cy="16" rx="8" ry="4.5" fill="#fff" opacity=".75" transform="rotate(-28 21 16)"/>
+</svg>
